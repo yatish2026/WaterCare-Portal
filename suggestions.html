@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suggestions & Feedback - WaterCare Portal</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">💧</span>
+                <span class="logo-text">WaterCare Portal</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="week.html">Weekly Activities</a></li>
+                <li><a href="report.html">Report Leak</a></li>
+                <li><a href="awareness.html">Safety Tips</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="suggestions.html" class="active">Suggestions</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <h1>Suggestions & Feedback</h1>
+        <p>Help us improve - Share your valuable feedback</p>
+    </section>
+
+    <!-- Suggestion Form -->
+    <section class="form-section">
+        <div class="form-container">
+            <div class="form-intro">
+                <h2>We Value Your Input</h2>
+                <p>Your feedback helps us improve water facilities and our project initiatives. Please share your suggestions and ideas with us.</p>
+            </div>
+
+            <form id="suggestion-form" class="suggestion-form">
+                <div class="form-group">
+                    <label for="sender-name">Your Name *</label>
+                    <input type="text" id="sender-name" name="sender-name" required placeholder="Enter your full name">
+                </div>
+
+                <div class="form-group">
+                    <label for="sender-email">Email Address *</label>
+                    <input type="email" id="sender-email" name="sender-email" required placeholder="your.email@college.edu">
+                </div>
+
+                <div class="form-group">
+                    <label for="category">Category *</label>
+                    <select id="category" name="category" required>
+                        <option value="">-- Select a category --</option>
+                        <option value="General Feedback">General Feedback</option>
+                        <option value="Water Facility Issue">Water Facility Issue</option>
+                        <option value="Project Improvement">Project Improvement</option>
+                        <option value="Feature Request">Feature Request</option>
+                        <option value="Recognition">Recognition/Appreciation</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Your Message *</label>
+                    <textarea id="message" name="message" required placeholder="Please share your thoughts, suggestions, or feedback..." rows="8"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label class="checkbox">
+                        <input type="checkbox" name="follow-up" id="follow-up">
+                        <span>I would like the team to follow up on my suggestion</span>
+                    </label>
+                </div>
+
+                <button type="submit" class="submit-button">Submit Feedback</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <div class="faq-container">
+            <div class="faq-item">
+                <h3>❓ How can I report a water issue?</h3>
+                <p>You can report water-related issues through our "Report a Leak" page. Simply fill out the form with details about the location and type of issue.</p>
+            </div>
+            <div class="faq-item">
+                <h3>❓ What should I do if I see contaminated water?</h3>
+                <p>Report it immediately through the leak reporting system or notify the campus administration. Do not consume the water and inform other users.</p>
+            </div>
+            <div class="faq-item">
+                <h3>❓ How often are water facilities inspected?</h3>
+                <p>Our team conducts regular inspections during the weekly activities. Critical issues are addressed within 24 hours of reporting.</p>
+            </div>
+            <div class="faq-item">
+                <h3>❓ Can I volunteer for this project?</h3>
+                <p>Yes! We welcome volunteers. Please contact us at watercareportal@college.edu or submit your interest through the suggestions form.</p>
+            </div>
+            <div class="faq-item">
+                <h3>❓ Is my feedback anonymous?</h3>
+                <p>You can choose to provide your contact details for follow-up, or submit anonymously. Both are equally valued.</p>
+            </div>
+            <div class="faq-item">
+                <h3>❓ What happens to my report after submission?</h3>
+                <p>Reports are reviewed by our team and forwarded to the appropriate campus departments. You'll receive updates on the action taken.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>WaterCare Portal</h4>
+                <p>Smart Campus Water Safety System</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="week.html">Activities</a></li>
+                    <li><a href="report.html">Report</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="awareness.html">Safety Tips</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="suggestions.html">Feedback</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p>Email: watercareportal@college.edu</p>
+                <p>Phone: +91-XXXX-XXXX-XX</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 WaterCare Portal. All rights reserved. | Community Service Project</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
